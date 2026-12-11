@@ -6,7 +6,7 @@ import json
 parcelles = {}
 nb_parcelles = {}
 
-with open(r"../Export_Parcelles_par_adresse SaintCierge.csv", 'r', encoding="utf-8") as fichier_csv:
+with open(r"data/Export_Parcelles_par_adresse SaintCierge.csv", 'r', encoding="utf-8") as fichier_csv:
     reader = csv.reader(fichier_csv, delimiter=';')
 
     l = 0   # Compteur de lignes
@@ -37,6 +37,6 @@ with open(r"../Export_Parcelles_par_adresse SaintCierge.csv", 'r', encoding="utf
 
 
 
-with gzip.open(r"../cadastre-07221-parcelles.json.gz", "rt", encoding="utf-8") as fichier_json:
+with gzip.open(r"data/cadastre-07221-parcelles.json.gz", "rt", encoding="utf-8") as fichier_json:
     data = json.load(fichier_json)
     print(data)
